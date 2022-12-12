@@ -25,3 +25,19 @@ The project is configured with CMake, and the role of each folder is listed belo
 - `misc`: Miscellaneous Files
 
 ## Road Map
+### Configuration Files
+#### Simulation Configuration (`.sim`)
+The simulation configuration follows the YAML syntax.
+
+> - Documentation: https://mmcesim.org/doc/cli/config
+
+#### Algorithm Design (`.alg`)
+The algorithm design file has extension `.alg`, which uses our designed ALG language.
+
+> - Documentation: https://mmcesim.org/doc/alg
+
+### Workflow
+The mmCEsim workflow is shown below.
+We now only focus on the CLI app.
+![mmCEsim Workflow](https://img.mmcesim.org/design/workflow.png)
+
