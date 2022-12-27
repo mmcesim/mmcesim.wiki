@@ -17,12 +17,14 @@ The project is configured with CMake, and the role of each folder is listed belo
   - `export`: Class Implementations Corresponding to Those in `include/export`
 - `ext`: 3rd Party Resources
   - `astyle`: Format Generated C++ Code
-  - `fmt`: C++ String Format (like That in C++20)
+  - `fmt`: C++ String Format (Like That in C++20)
   - `yaml-cpp`: Parse YAML Configuration (`.sim`)
 - `test`: Test Files Including `CTest` Configuration
 - `doc`: Documentation (*Currently Empty*)
 - `bin`: Generated Binary Executable
 - `misc`: Miscellaneous Files
+
+Doxygen documentation is available at: https://dev.mmcesim.org.
 
 ## Road Map
 ### Configuration Files
