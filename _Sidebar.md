@@ -11,3 +11,4 @@
 - [Blog](https://blog.mmcesim.org)
 - [Publications](https://pub.mmcesim.org)
 - [Dev Doc](https://dev.mmcesim.org)
+- [PDF Manual](https://pub.mmcesim.org/mmCEsim-doc.pdf)
