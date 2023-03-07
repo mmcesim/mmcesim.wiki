@@ -1,7 +1,7 @@
 ## Wiki Structure
 - [Home](https://github.com/mmcesim/mmcesim/wiki): Structure and Road Map
 - [Code Style](https://github.com/mmcesim/mmcesim/wiki/Code-Style): Use of Clang-Format
-- [Release Checklist](https://github.com/mmcesim/mmcesim/wiki/Release--Checklist)
+- [Release Checklist](https://github.com/mmcesim/mmcesim/wiki/Release-Checklist)
 
 ## Project Links
 - [Website](https://mmcesim.org)
