@@ -3,6 +3,7 @@
 - [ ] Doxygen comment version (`@version xxx`)
 - [ ] `CITATION.cff` version and date
 - [ ] `misc/release_note.md`
+- [ ] `misc/Doxyfile` field `PROJECT_NUMBER`
 
 ## Documentation
 - [ ] [`mmCEsim-doc.pdf`](https://pub.mmcesim.org/mmCEsim-doc.pdf) Documentation
