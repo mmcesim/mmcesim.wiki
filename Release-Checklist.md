@@ -5,6 +5,7 @@
 - [ ] `CITATION.cff` version and date
 - [ ] `misc/release_note.md`
 - [ ] `misc/Doxyfile` field `PROJECT_NUMBER`
+- [ ] `include/mmcesim/tex/simreport.cls` version
 
 ## Documentation
 - [ ] [`mmCEsim-doc.pdf`](https://pub.mmcesim.org/mmCEsim-doc.pdf) Documentation
